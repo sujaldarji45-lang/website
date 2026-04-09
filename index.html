@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSY Store | Epic Kicks</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app-container">
+        <img src="images/nike/nike1.jpg" width="200">
+
+        <div id="view-entrance" class="view active">
+            <div class="entrance-bg">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="entrance-content">
+                <h1 class="welcome-text">
+                    <span>w</span><span>e</span><span>l</span><span>c</span><span>o</span><span>m</span><span>e</span>
+                    <span>t</span><span>o</span>
+                    <span class="highlight">jsy store</span>
+                </h1>
+                <p class="subtitle">Step into the future of footwear.</p>
+                <button id="btn-enter" class="epic-btn">
+                    <span>Enter Main Page</span>
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="view-main" class="view hidden">
+            <header>
+                <div class="logo-box">
+                    <i class="ri-vip-crown-fill logo-icon"></i>
+                    <h2 class="brand-name">JSY <span class="highlight">Store</span></h2>
+                </div>
+                <div class="header-actions">
+                    <button id="btn-cart-toggle" class="icon-btn">
+                        <i class="ri-shopping-cart-2-fill"></i>
+                        <span id="cart-badge">0</span>
+                    </button>
+                    <button id="btn-theme-toggle" class="icon-btn">
+                        <i class="ri-sun-fill" id="theme-icon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <nav class="main-nav">
+                <ul>
+                    <li id="nav-home" class="active">Home</li>
+                    <li><a href="shop.html">Discover</a></li>
+                    <li><a href="sale.html">Sale</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <main class="content-area">
+                <section id="section-brands" class="active-section">
+                    <div class="hero-wrapper">
+                        <video autoplay loop muted playsinline class="hero-video" poster="images/nike/nike1.jpg">
+                            <source src="file:///C:/Users/Sujal%20Darji/Downloads/7166787-uhd_4096_2160_30fps.mp4"
+                                type="video/mp4">
+                        </video>
+                        <div class="hero-overlay">
+                            <h2 class="hero-title">JUST DO IT.</h2>
+                            <p class="hero-subtitle">STEP INTO GREATNESS WITH EPIC PREMIERE KICKS</p>
+                            <button class="epic-btn hero-btn"
+                                onclick="document.getElementById('brands-grid').scrollIntoView({behavior: 'smooth', block: 'start' })">
+                                Shop Collection <i class="ri-arrow-down-circle-line"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="section-header" style="margin-top: 40px;">
+                        <h3>Top Brands</h3>
+                        <p>Explore collections from the best creators.</p>
+                    </div>
+                    <div id="brands-grid" class="cards-grid">
+                    </div>
+
+                    <div class="spotlight-section">
+                        <div class="spotlight-header">
+                            <h2>SPOTLIGHT</h2>
+                            <p>Classic silhouettes and cutting-edge innovation to build your game from the ground up.
+                            </p>
+                        </div>
+                        <div class="spotlight-grid">
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike1.jpg" alt="Air Jordan 1">
+                                <span>Air Jordan 1</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike2.jpg" alt="Air Force 1">
+                                <span>Air Force 1</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike3.jpg" alt="Dunk">
+                                <span>Dunk</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike4.jpg" alt="Pegasus Premium">
+                                <span>Pegasus Premium</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike5.jpg" alt="Air Max">
+                                <span>Air Max</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike6.jpg" alt="Vomero 18">
+                                <span>Vomero 18</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike7.jpg" alt="Metcon">
+                                <span>Metcon</span>
+                            </a>
+                            <a href="#" class="spotlight-item">
+                                <img src="images/nike/nike8.jpg" alt="Court Vision">
+                                <span>Court Vision</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section-products" class="hidden-section">
+                    <div class="section-header nav-header">
+                        <button id="btn-back-brands" class="text-btn">
+                            <i class="ri-arrow-left-s-line"></i> Back to Brands
+                        </button>
+                        <h3 id="current-brand-title">Brand Name</h3>
+                    </div>
+                    <div id="products-grid" class="cards-grid">
+
+                    </div>
+                </section>
+            </main>
+
+            <footer class="site-footer">
+                <div class="footer-top">
+                    <div class="footer-col strong-links">
+                        <ul>
+                            <li><a href="#">FIND A STORE</a></li>
+                            <li><a href="#">BECOME A MEMBER</a></li>
+                            <li><a href="#">SIGN UP FOR EMAIL</a></li>
+                            <li><a href="#">SEND US FEEDBACK</a></li>
+                            <li><a href="#">STUDENT DISCOUNTS</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>GET HELP</h4>
+                        <ul>
+                            <li><a href="#">Order Status</a></li>
+                            <li><a href="#">Delivery</a></li>
+                            <li><a href="#">Returns</a></li>
+                            <li><a href="#">Payment Options</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>ABOUT JSY</h4>
+                        <ul>
+                            <li><a href="#">News</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Investors</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col social-col">
+                        <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        <a href="#"><i class="ri-facebook-box-fill"></i></a>
+                        <a href="#"><i class="ri-youtube-line"></i></a>
+                        <a href="#"><i class="ri-instagram-line"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p><i class="ri-map-pin-line"></i> India &nbsp;|&nbsp; &copy; 2026 JSY Store, Inc. All Rights
+                            Reserved</p>
+                    </div>
+                    <div class="bottom-links">
+                        <a href="#">Guides</a>
+                        <a href="#">Terms of Sale</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">JSY Privacy Policy</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+
+        <div id="cart-overlay" class="overlay hidden"></div>
+        <div id="cart-sidebar" class="sidebar hidden">
+            <div class="sidebar-header">
+                <h3>Your Cart <i class="ri-shopping-bag-line"></i></h3>
+                <button id="btn-close-cart" class="icon-btn"><i class="ri-close-line"></i></button>
+            </div>
+            <div id="cart-items" class="cart-items-container">
+
+                <div class="empty-cart-msg">Your cart is empty.</div>
+            </div>
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="cart-total-price">₹0</span>
+                </div>
+                <button id="btn-buy-now" class="epic-btn full-width" disabled>
+                    Buy Now <i class="ri-secure-payment-line"></i>
+                </button>
+            </div>
+        </div>
+
+
+        <div id="checkout-overlay" class="overlay hidden">
+            <div class="modal">
+                <div class="modal-header">
+                    <h3>Secure Checkout</h3>
+                    <button id="btn-close-checkout" class="icon-btn"><i class="ri-close-line"></i></button>
+                </div>
+                <form id="checkout-form" class="checkout-form">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="cust-name" required placeholder="Sujal Darji">
+                    </div>
+                    <div class="input-group">
+                        <label>Mobile Number</label>
+                        <input type="tel" id="cust-phone" required placeholder="+91 00000 00000">
+                    </div>
+                    <div class="input-group">
+                        <label>Delivery Address</label>
+                        <textarea id="cust-address" required placeholder="Enter full address..."></textarea>
+                    </div>
+                    <div style="display: flex; gap: 15px;">
+                        <div class="input-group" style="flex: 1;">
+                            <label>City</label>
+                            <input type="text" id="cust-city" required placeholder="Ahmedabad">
+                        </div>
+                        <div class="input-group" style="flex: 1;">
+                            <label>PIN Code</label>
+                            <input type="text" id="cust-pincode" required placeholder="380001">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Payment Method</label>
+                        <div class="payment-options">
+                            <label class="pay-opt active">
+                                <input type="radio" name="payment" value="upi" checked>
+                                <i class="ri-qr-code-line"></i> UPI
+                            </label>
+                            <label class="pay-opt">
+                                <input type="radio" name="payment" value="cod">
+                                <i class="ri-money-rupee-circle-line"></i> Cash on Delivery
+                            </label>
+                        </div>
+                        <div id="qr-code-box" class="qr-box">
+                            <img src="C:\Users\Sujal Darji\OneDrive\Pictures\WhatsApp Image 2026-04-03 at 1.33.27 PM.jpeg"
+                                alt="UPI QR">
+                        </div>
+                    </div>
+                    <div class="bill-summary">
+                        <div class="row"><span>Subtotal:</span><span id="bill-sub">₹0</span></div>
+                        <div class="row"><span>Taxes (18%):</span><span id="bill-tax">₹0</span></div>
+                        <div class="row total"><span>Grand Total:</span><span id="bill-grand">₹0</span></div>
+                    </div>
+                    <button type="submit" class="epic-btn full-width flash-btn mt-4 shape-shift-btn">
+                        Place Order <i class="ri-checkbox-circle-line"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div id="view-success" class="view hidden">
+            <div class="success-content">
+                <div class="success-icon-wrapper">
+                    <i class="ri-check-double-line success-icon"></i>
+                </div>
+                <h1 class="glow-text">Order Placed!</h1>
+                <p>Your epic kicks are on their way to you.</p>
+                <div class="confetti-container"></div>
+                <button id="btn-home" class="epic-btn outline mt-4 shape-shift-btn">Back to Home</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="app1 (1) (1).js"></script>
+</body>
+
+</html>

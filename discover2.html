@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover | JSY Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<style>
+
+:root {
+    --navy-base: #061121;
+    --navy-light: #112240;
+    --navy-lighter: #233554;
+    --accent-blue: #64ffda;
+    --text-main: #ccd6f6;
+    --text-muted: #8892b0;
+    --glass-bg: rgba(17, 34, 64, 0.7);
+    --glass-border: rgba(100, 255, 218, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background: var(--navy-base);
+    color: var(--text-main);
+}
+
+/* HEADER SAME STYLE */
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--glass-border);
+    background: rgba(6, 17, 33, 0.8);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-link {
+    color: var(--text-main);
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: var(--accent-blue);
+}
+
+/* DISCOVER SECTION */
+.discover {
+    padding: 50px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.section-title span {
+    color: var(--accent-blue);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-width: 360px;
+    transition: all 0.3s ease;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 360px));
+    justify-content: start; /* 👈 LEFT ALIGN */
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-color: rgba(100,255,218,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 18px 18px 0 0;
+}
+
+.card-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+/* Push button to bottom */
+.card-content .btn {
+    margin-top: auto;
+}
+
+.card:hover img {
+    transform: scale(1.08);
+}
+
+.discover {
+    padding: 50px 60px;
+    max-width: 1400px;
+    margin: auto; /* center whole layout */
+}
+
+.section-title {
+    margin-left: 5px;
+    margin-bottom: 25px;
+}
+.btn {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid var(--accent-blue);
+    color: var(--accent-blue);
+    background: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: rgba(100,255,218,0.1);
+}
+
+/* BADGE */
+.badge {
+    position: absolute;
+    background: var(--accent-blue);
+    color: black;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    top: 10px;
+    left: 10px;
+}
+
+.card-wrapper {
+    position: relative;
+}
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(100,255,218,0.4);
+    transform: scale(0);
+    animation: ripple 0.6s linear;
+}
+
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+  <header>
+        <a href="index.html" class="logo">
+            <i class="ri-vip-crown-fill"></i> JSY Store
+        </a>
+        <a href="index.html" class="nav-link">
+            <i class="ri-arrow-left-line"></i> Back to Home
+        </a>
+    </header>
+
+<section class="discover">
+
+    <!-- 🔥 SECTION 1 -->
+    <h2 class="section-title">Latest Drop <span>Picks</span></h2>
+    <div class="cards">
+
+        <div class="card-wrapper">
+            <div class="badge">NEW</div>
+            <div class="card">
+                <img src="./images/nike/nike1.jpg">
+                <div class="card-content">
+                    <h3>Nike Air Max</h3>
+                    <p>Fresh drop 🔥</p>
+                    <button class="btn">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="./images/nike/nike4.jpg">
+                <div class="card-content">
+                    <h3>Nike React Infinity</h3>
+                    <p>Best Sneak 🔥</p>
+                    <button class="btn">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="./images/nike/nike12.jpg">
+                <div class="card-content">
+                    <h3>Nike Air Max Plus</h3>
+                    <p>Fresh drop 🔥</p>
+                    <button class="btn">Explore</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 🔥 SECTION 2 -->
+    <h2 class="section-title">Trending on Carts <span>Brands</span></h2>
+    <div class="cards">
+
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="./images/adidas/adidas1.jpg">
+                <div class="card-content">
+                    <h3>Adidas Ultraboost</h3>
+                    <p>Top trending</p>
+                    <button class="btn">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="./images/adidas/adidas2.jpg">
+                <div class="card-content">
+                    <h3>Adidas NMD</h3>
+                    <p>Street style 🔥</p>
+                    <button class="btn">Explore</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 🔥 SECTION 3 -->
+    <h2 class="section-title">Coming Soon on Cart <span>Alerts</span></h2>
+    <div class="cards">
+
+        <div class="card-wrapper">
+            <div class="badge">SOON</div>
+            <div class="card">
+                <img src="./images/puma/puma1.jpg">
+                <div class="card-content">
+                    <h3>Puma Future Rider</h3>
+                    <p>Coming soon 🚀</p>
+                    <button class="btn">Notify Me</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="./images/puma/puma2.jpg">
+                <div class="card-content">
+                    <h3>Puma RS-X</h3>
+                    <p>Dropping soon ⚡</p>
+                    <button class="btn">Notify Me</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<script>
+
+// 🔥 1. SCROLL REVEAL ANIMATION
+const cards = document.querySelectorAll(".card-wrapper");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+}, { threshold: 0.2 });
+
+cards.forEach(card => {
+    card.style.opacity = "0";
+    card.style.transform = "translateY(40px)";
+    card.style.transition = "0.6s ease";
+    observer.observe(card);
+});
+
+
+// 🔥 2. HOVER TILT EFFECT
+cards.forEach(card => {
+    card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const rotateX = (y / rect.height - 0.5) * 8;
+        const rotateY = (x / rect.width - 0.5) * -8;
+
+        card.style.transform = `translateY(-5px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+    });
+
+    card.addEventListener("mouseleave", () => {
+        card.style.transform = "translateY(0) rotateX(0) rotateY(0)";
+    });
+});
+
+// 🔥 3. BUTTON RIPPLE EFFECT
+document.querySelectorAll(".btn").forEach(btn => {
+    btn.addEventListener("click", function(e) {
+
+        // Ripple
+        const circle = document.createElement("span");
+        const diameter = Math.max(this.clientWidth, this.clientHeight);
+        const radius = diameter / 2;
+
+        circle.style.width = circle.style.height = `${diameter}px`;
+        circle.style.left = `${e.clientX - this.offsetLeft - radius}px`;
+        circle.style.top = `${e.clientY - this.offsetTop - radius}px`;
+        circle.classList.add("ripple");
+
+        const ripple = this.getElementsByClassName("ripple")[0];
+        if (ripple) ripple.remove();
+        this.appendChild(circle);
+
+        // Notify logic
+        if(this.innerText.includes("Notify")){
+            this.innerText = "Added 🔔";
+            this.style.background = "rgba(100,255,218,0.2)";
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
